@@ -1,0 +1,5 @@
+# Nitro auto-detects Netlify at build time and uses its "netlify" preset:
+# static files go to dist/ and the SSR function to .netlify/functions-internal/.
+[build]
+  command = "bun run build"
+  publish = "dist"
