@@ -22,12 +22,13 @@ export type Database = {
           file_size: number
           file_type: string
           id: string
-          pages: Json
+          pages: NonNullable<Json>
           processing_status: string
           storage_path: string
           title: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           content_hash: string
           created_at?: string
@@ -35,7 +36,7 @@ export type Database = {
           file_size: number
           file_type: string
           id?: string
-          pages?: Json
+          pages?: NonNullable<Json>
           processing_status?: string
           storage_path: string
           title: string
@@ -48,7 +49,7 @@ export type Database = {
           file_size?: number
           file_type?: string
           id?: string
-          pages?: Json
+          pages?: NonNullable<Json>
           processing_status?: string
           storage_path?: string
           title?: string
@@ -69,6 +70,7 @@ export type Database = {
           topic: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           document_id: string
@@ -110,6 +112,7 @@ export type Database = {
           id: string
           organization: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           full_name?: string
@@ -126,7 +129,7 @@ export type Database = {
       }
       quiz_attempts: {
         Row: {
-          answers: Json
+          answers: NonNullable<Json>
           completed_at: string
           id: string
           percentage: number
@@ -136,8 +139,9 @@ export type Database = {
           total_questions: number
           user_id: string
         }
+        ComputedFields: never
         Insert: {
-          answers: Json
+          answers: NonNullable<Json>
           completed_at?: string
           id?: string
           percentage: number
@@ -148,7 +152,7 @@ export type Database = {
           user_id: string
         }
         Update: {
-          answers?: Json
+          answers?: NonNullable<Json>
           completed_at?: string
           id?: string
           percentage?: number
@@ -174,17 +178,18 @@ export type Database = {
           difficulty: string
           document_id: string
           id: string
-          questions: Json
+          questions: NonNullable<Json>
           title: string
           total_questions: number
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           difficulty: string
           document_id: string
           id?: string
-          questions: Json
+          questions: NonNullable<Json>
           title: string
           total_questions: number
           user_id: string
@@ -194,7 +199,7 @@ export type Database = {
           difficulty?: string
           document_id?: string
           id?: string
-          questions?: Json
+          questions?: NonNullable<Json>
           title?: string
           total_questions?: number
           user_id?: string
@@ -211,15 +216,16 @@ export type Database = {
       }
       study_guides: {
         Row: {
-          content: Json
+          content: NonNullable<Json>
           created_at: string
           document_id: string
           guide_type: string
           id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
-          content: Json
+          content: NonNullable<Json>
           created_at?: string
           document_id: string
           guide_type: string
@@ -227,7 +233,7 @@ export type Database = {
           user_id: string
         }
         Update: {
-          content?: Json
+          content?: NonNullable<Json>
           created_at?: string
           document_id?: string
           guide_type?: string
@@ -253,6 +259,7 @@ export type Database = {
           role: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           content: string
           created_at?: string
